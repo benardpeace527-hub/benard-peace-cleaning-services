@@ -12,7 +12,7 @@ Visitors can request a personalized quote on WhatsApp; the site does not invent 
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` enables GitHub Pages and publishes the site whenever changes are pushed to `main`. The site will be available at:
+In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow in `.github/workflows/deploy.yml` then publishes the site whenever changes are pushed to `main`; if GitHub holds the first run for approval, approve it under **Actions**. The site will be available at:
 
 `https://benardpeace527-hub.github.io/benard-peace-cleaning-services/`
 
