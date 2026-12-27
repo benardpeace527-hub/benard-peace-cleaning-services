@@ -93,6 +93,16 @@ h1 em, h2 em { color: #e9a678; font-weight: 400; }
 .feedback-card textarea { width: 100%; min-height: 105px; resize: vertical; padding: .8rem; border: 1px solid #dce2da; border-radius: 2px; color: var(--ink); background: white; font: inherit; font-size: .82rem; }
 .feedback-card textarea:focus { outline: 2px solid #6b8d79; outline-offset: 1px; }
 .feedback-note { margin: .5rem 0 1.1rem; color: var(--muted); font-size: .69rem; line-height: 1.6; }
+.quote-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10%; align-items: center; background: var(--cream); }
+.quote-intro h2 { margin-bottom: 1.05rem; color: var(--forest); font: 400 clamp(2.6rem, 4vw, 3.8rem)/1.02 Georgia, "Times New Roman", serif; letter-spacing: -.045em; }
+.quote-intro h2 em { color: #6b8d79; }
+.quote-intro > p:last-child { max-width: 370px; color: var(--muted); font-size: .88rem; line-height: 1.8; }
+.quote-card { display: grid; gap: 1rem; padding: 1.8rem; border: 1px solid #e5e9e0; background: #fffefb; }
+.quote-label { display: grid; gap: .5rem; color: var(--forest); font-size: .77rem; font-weight: 700; }
+.quote-label input, .quote-label select, .quote-label textarea { width: 100%; min-height: 44px; padding: .7rem .8rem; border: 1px solid #dce2da; border-radius: 2px; color: var(--ink); background: white; font: inherit; font-size: .82rem; }
+.quote-label textarea { min-height: 86px; resize: vertical; }
+.quote-label input:focus, .quote-label select:focus, .quote-label textarea:focus { outline: 2px solid #6b8d79; outline-offset: 1px; }
+.quote-note { margin: 0; color: var(--muted); font-size: .69rem; line-height: 1.6; }
 .contact { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10%; }
 .contact-options { display: flex; flex-direction: column; }
 .contact-row { min-height: 69px; display: grid; grid-template-columns: 1fr 2fr 20px; align-items: center; gap: .7rem; border-bottom: 1px solid #e6e8e1; text-decoration: none; font-size: .84rem; }
@@ -138,7 +148,9 @@ h1 em, h2 em { color: #e9a678; font-weight: 400; }
   .promise { min-height: 420px; }
   .contact { grid-template-columns: 1fr; gap: 1rem; }
   .feedback-section { grid-template-columns: 1fr; gap: 1rem; }
+  .quote-section { grid-template-columns: 1fr; gap: 1rem; }
   .feedback-card { padding: 1.3rem; }
+  .quote-card { padding: 1.3rem; }
   .contact-row { grid-template-columns: 1fr 2fr 16px; font-size: .77rem; }
   .contact-kind { font-size: .5rem; }
   .site-footer { flex-wrap: wrap; padding: 1.25rem 6%; }

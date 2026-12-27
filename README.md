@@ -2,6 +2,8 @@
 
 A mobile-friendly, installable website for Benard Peace’s detailed car washing, carpet cleaning, and sofa set cleaning services.
 
+Visitors can request a personalized quote on WhatsApp; the site does not invent prices. Customer feedback can also be sent directly to Benard.
+
 ## Contact
 
 - Call: 0757 348122 or 0738 794363
@@ -16,4 +18,4 @@ The workflow in `.github/workflows/deploy.yml` enables GitHub Pages and publishe
 
 ## Install on a phone
 
-Open the published HTTPS link on your phone. On Android, use the **Install app** prompt or the browser menu. On iPhone, open the site in Safari, tap **Share**, then **Add to Home Screen**. The service worker also keeps the core site available offline after its first successful visit.
+Open the published HTTPS link on your phone. On Android, use the **Install app** prompt or the browser menu. On iPhone, open the site in Safari, tap **Share**, then **Add to Home Screen**. The service worker keeps the core site available offline after its first successful visit and only clears caches owned by this app.
