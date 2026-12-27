@@ -10,9 +10,7 @@ A mobile-friendly, installable website for Benard Peace’s detailed car washing
 
 ## Publish with GitHub Pages
 
-The workflow in `.github/workflows/deploy.yml` publishes the site to GitHub Pages whenever changes are pushed to `main`.
-
-After the first push, enable **Settings → Pages → Build and deployment → Source: GitHub Actions** in the repository. The site will then be available at:
+The workflow in `.github/workflows/deploy.yml` enables GitHub Pages and publishes the site whenever changes are pushed to `main`. The site will be available at:
 
 `https://benardpeace527-hub.github.io/benard-peace-cleaning-services/`
 

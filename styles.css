@@ -78,6 +78,21 @@ h1 em, h2 em { color: #e9a678; font-weight: 400; }
 .promise-copy { max-width: 445px; margin-bottom: 1.6rem; color: #c7d4cc; font-size: .88rem; line-height: 1.8; }
 .button-green { color: white; background: #315d4c; }
 .button-green:hover { background: #3e705b; }
+.feedback-section { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10%; align-items: center; background: var(--cream); }
+.feedback-intro h2 { margin-bottom: 1.05rem; color: var(--forest); font: 400 clamp(2.6rem, 4vw, 3.8rem)/1.02 Georgia, "Times New Roman", serif; letter-spacing: -.045em; }
+.feedback-intro h2 em { color: #6b8d79; }
+.feedback-intro > p:last-child { max-width: 370px; color: var(--muted); font-size: .88rem; line-height: 1.8; }
+.feedback-card { padding: 1.8rem; border: 1px solid #e5e9e0; background: #fffefb; }
+.rating-fieldset { margin: 0 0 1.2rem; padding: 0; border: 0; }
+.rating-fieldset legend, .feedback-label { display: block; margin-bottom: .55rem; color: var(--forest); font-size: .77rem; font-weight: 700; }
+.rating-options { display: flex; flex-direction: row-reverse; justify-content: flex-end; width: fit-content; }
+.rating-options input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+.rating-options label { padding: 0 .13rem; color: #cdd5cd; cursor: pointer; font-size: 2rem; line-height: 1.1; }
+.rating-options input:checked + label, .rating-options input:checked ~ input + label, .rating-options label:hover, .rating-options label:hover ~ label { color: var(--orange); }
+.rating-options input:focus-visible + label { outline: 2px solid var(--forest); outline-offset: 2px; }
+.feedback-card textarea { width: 100%; min-height: 105px; resize: vertical; padding: .8rem; border: 1px solid #dce2da; border-radius: 2px; color: var(--ink); background: white; font: inherit; font-size: .82rem; }
+.feedback-card textarea:focus { outline: 2px solid #6b8d79; outline-offset: 1px; }
+.feedback-note { margin: .5rem 0 1.1rem; color: var(--muted); font-size: .69rem; line-height: 1.6; }
 .contact { display: grid; grid-template-columns: .9fr 1.1fr; gap: 10%; }
 .contact-options { display: flex; flex-direction: column; }
 .contact-row { min-height: 69px; display: grid; grid-template-columns: 1fr 2fr 20px; align-items: center; gap: .7rem; border-bottom: 1px solid #e6e8e1; text-decoration: none; font-size: .84rem; }
@@ -122,6 +137,8 @@ h1 em, h2 em { color: #e9a678; font-weight: 400; }
   .service-symbol { height: 65px; }
   .promise { min-height: 420px; }
   .contact { grid-template-columns: 1fr; gap: 1rem; }
+  .feedback-section { grid-template-columns: 1fr; gap: 1rem; }
+  .feedback-card { padding: 1.3rem; }
   .contact-row { grid-template-columns: 1fr 2fr 16px; font-size: .77rem; }
   .contact-kind { font-size: .5rem; }
   .site-footer { flex-wrap: wrap; padding: 1.25rem 6%; }

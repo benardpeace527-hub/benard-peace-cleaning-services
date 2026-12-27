@@ -1,4 +1,4 @@
-const CACHE_NAME = "benard-peace-cleaning-v1";
+const CACHE_NAME = "benard-peace-cleaning-v2";
 const APP_FILES = [
   "./",
   "./index.html",

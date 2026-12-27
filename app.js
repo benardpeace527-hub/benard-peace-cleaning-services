@@ -26,6 +26,16 @@ dismissButton.addEventListener("click", () => {
   installBanner.hidden = true;
 });
 
+document.querySelector("#feedback-form").addEventListener("submit", (event) => {
+  event.preventDefault();
+  const formData = new FormData(event.currentTarget);
+  const rating = Number(formData.get("rating"));
+  const message = String(formData.get("message")).trim();
+  const stars = "★".repeat(rating);
+  const text = `Hello Benard, I'd like to share feedback about your cleaning service.\n\nRating: ${stars} (${rating}/5)\n\n${message}`;
+  window.open(`https://wa.me/254757348122?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
+});
+
 window.addEventListener("appinstalled", () => {
   installBanner.hidden = true;
   installPrompt = null;
